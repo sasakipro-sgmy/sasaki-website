@@ -254,6 +254,30 @@ footer{background:var(--dark);color:#9d988e;padding:clamp(64px,9vh,100px) 0 48px
   .facts li{grid-template-columns:1fr;gap:3px}
   .sec-head{gap:16px}
 }
+
+/* catalog categories: colour / care / styling */
+.cat{padding:clamp(56px,8vh,96px) 0}
+.cat + .cat{border-top:1px solid var(--line)}
+.cat-head{display:flex;align-items:baseline;gap:24px;margin-bottom:clamp(36px,5vh,60px)}
+.cat-head h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:clamp(44px,6vw,84px);line-height:1;margin:0}
+.cat-head h3 em{font-style:italic;color:var(--bronze);font-weight:400}
+.cat-head .line{flex:1;height:1px;background:var(--line);align-self:center}
+.cat-hero{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(32px,5vw,80px);align-items:center}
+.cat-hero.flip{grid-template-columns:.75fr 1.25fr}
+.cat-hero figure{margin:0;overflow:hidden}
+.cat-hero figure img{width:100%;height:100%;aspect-ratio:16/10;object-fit:cover;filter:saturate(.94)}
+.cat-hero figure.tall img{aspect-ratio:4/5}
+.cat-list{list-style:none;margin:28px 0 0;padding:0;border-top:1px solid var(--line)}
+.cat-list li{display:flex;justify-content:space-between;gap:20px;padding:14px 0;border-bottom:1px solid var(--line);font-size:14px}
+.cat-list li span{color:var(--muted);font-weight:300;text-align:right}
+.cat-gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:6px}
+.cat-gallery figure{margin:0;position:relative;overflow:hidden;aspect-ratio:1/1}
+.cat-gallery img{width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.6,.2,1)}
+.cat-gallery figure:hover img{transform:scale(1.045)}
+.cat-gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:36px 16px 14px;color:#fff;font-size:10.5px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;background:linear-gradient(transparent,rgba(10,9,8,.65))}
+.cat-wide{margin:6px 0 0;overflow:hidden}
+.cat-wide img{width:100%;aspect-ratio:21/9;object-fit:cover}
+@media (max-width:920px){.cat-hero,.cat-hero.flip{grid-template-columns:1fr}.cat-gallery{grid-template-columns:repeat(2,1fr)}}
 </style>
 </head>
 <body>
@@ -324,50 +348,76 @@ footer{background:var(--dark);color:#9d988e;padding:clamp(64px,9vh,100px) 0 48px
   </div>
 </section>
 
-<!-- PRODUCTS -->
+<!-- PRODUCTS : COLOUR / CARE / STYLING -->
 <section class="products" id="products">
   <div class="wrap">
     <div class="sec-head"><span class="index">02</span><h2>The <em>Collection</em></h2><span class="line"></span></div>
 
-    <article class="product">
-      <div>
-        <span class="index">N°1 — COLOUR</span>
-        <h3>Hair <em>Colour</em></h3>
-        <p class="kind">Base / Look / Controller</p>
-        <p class="body-copy">Over 30 naturally derived plant ingredients nourish the scalp and hair, help prevent damage and maintain oil–moisture balance — for vivid colour results and healthier hair.</p>
-        <p class="spec">Colour Cream Base / Look — 80g<span>Oxidiser 3% / 6% / 9% — 1100g</span></p>
+    <!-- COLOUR -->
+    <div class="cat" id="colour">
+      <div class="cat-head"><span class="index">N°1</span><h3>Hair <em>Colour</em></h3><span class="line"></span></div>
+      <div class="cat-hero">
+        <figure><img src="assets/catalog/color-results.jpg" alt="SASAKI colour results — pink, blue, black, blonde and silver hair"></figure>
+        <div>
+          <p class="kind">Base · Look · Controller · Authentic</p>
+          <p class="body-copy">Over 30 naturally derived plant ingredients nourish the scalp and hair, help prevent damage and maintain oil–moisture balance — for vivid colour results and healthier hair.</p>
+          <ul class="cat-list">
+            <li>Base High Cover <span>Grey coverage</span></li>
+            <li>Look <span>Trend colour</span></li>
+            <li>Controller <span>Colour control</span></li>
+            <li>Authentic <span>White Night · Off The Black</span></li>
+            <li>Oxidiser <span>3% / 6% / 9%</span></li>
+          </ul>
+        </div>
       </div>
-      <div class="media"><img src="assets/product-color.jpg" alt="SASAKI Hair Color Base and Look product boxes"></div>
-    </article>
-
-    <article class="product">
-      <div class="media cover"><img src="assets/product-nutrikey.jpg" alt="SASAKI Nutrikey shampoo and treatment line-up"></div>
-      <div>
-        <span class="index">N°2 — CARE</span>
-        <h3><em>Nutrikey</em></h3>
-        <p class="kind">Shampoo · Treatment</p>
-        <p class="body-copy">A support care line developed with over 30 plant-derived ingredients and the core nutrients damaged hair needs. Mildly acidic care for elastic, glossy, healthy hair texture — your KEY to better hair.</p>
-        <p class="spec">Shampoo — 320g | 750g | 1000g<span>Treatment — 320ml | 750ml | 1000ml</span></p>
+      <div class="cat-gallery">
+        <figure><img src="assets/catalog/color-violet.jpg" alt="Very Violet colour result"><figcaption>Very Violet</figcaption></figure>
+        <figure><img src="assets/catalog/color-ashviolet.jpg" alt="Ash Violet colour result"><figcaption>Ash Violet</figcaption></figure>
+        <figure><img src="assets/catalog/color-pink.jpg" alt="Pale Pink colour result"><figcaption>Pale Pink</figcaption></figure>
+        <figure><img src="assets/catalog/color-silver.jpg" alt="Silver Gray colour result"><figcaption>Silver Gray</figcaption></figure>
       </div>
-    </article>
-
-    <article class="product">
-      <div>
-        <span class="index">N°3 — SCALP</span>
-        <h3>Support <em>Oil</em></h3>
-        <p class="kind">Scalp Support Oil</p>
-        <p class="body-copy">A light, closely adhering oil that spreads easily on the scalp. Olive oil, caprylic/capric triglyceride and hydrogenated vegetable oil form a moisture barrier that protects against external irritation and keeps skin hydrated and healthy.</p>
-        <p class="spec">50ml × 2EA</p>
-      </div>
-      <div class="media"><img src="assets/product-oil.jpg" alt="SASAKI Scalp Support Oil spray"></div>
-    </article>
-
-    <div class="lineup">
-      <figure><div class="thumb"><img src="assets/product-color.jpg" alt="SASAKI Hair Color"></div><figcaption>HAIR COLOR<span>Base · Look · Controller</span></figcaption></figure>
-      <figure><div class="thumb"><img src="assets/product-oil.jpg" alt="SASAKI Support Oil"></div><figcaption>SUPPORT OIL<span>Scalp Support Oil</span></figcaption></figure>
-      <figure><div class="thumb"><img src="assets/product-nutrikey.jpg" alt="SASAKI Nutrikey"></div><figcaption>NUTRIKEY<span>Shampoo · Treatment</span></figcaption></figure>
-      <figure><div class="thumb"><img src="assets/styling.jpg" alt="SASAKI Styling"></div><figcaption>STYLING<span>Spray · Wax · Essence</span></figcaption></figure>
+      <figure class="cat-wide"><img src="assets/catalog/color-lineup.jpg" alt="SASAKI hair colour and oxidiser line-up"></figure>
     </div>
+
+    <!-- CARE -->
+    <div class="cat" id="care">
+      <div class="cat-head"><span class="index">N°2</span><h3>Hair <em>Care</em></h3><span class="line"></span></div>
+      <div class="cat-hero flip">
+        <div>
+          <p class="kind">Nutrikey · Homepro</p>
+          <p class="body-copy">A support care line developed with over 30 plant-derived ingredients and the core nutrients damaged hair needs. Mildly acidic care for elastic, glossy, healthy hair texture — your KEY to better hair.</p>
+          <ul class="cat-list">
+            <li>Nutrikey Shampoo <span>pH 5.5</span></li>
+            <li>Nutrikey Treatment <span>pH 4.8</span></li>
+            <li>Homepro Care <span>Scalp · Anti Hair Loss</span></li>
+            <li>Scalp Support Oil <span>Moisture barrier</span></li>
+          </ul>
+        </div>
+        <figure><img src="assets/catalog/care-nutrikey.jpg" alt="SASAKI Nutrikey shampoo and treatment line-up"></figure>
+      </div>
+      <figure class="cat-wide"><img src="assets/catalog/care-homepro.jpg" alt="SASAKI Homepro home care line"></figure>
+    </div>
+
+    <!-- STYLING -->
+    <div class="cat" id="styling">
+      <div class="cat-head"><span class="index">N°3</span><h3><em>Styling</em></h3><span class="line"></span></div>
+      <div class="cat-hero">
+        <figure class="tall"><img src="assets/styling.jpg" alt="SASAKI styling — holding sprays, wax and essence"></figure>
+        <div>
+          <p class="kind">Spray · Wax · Essence</p>
+          <p class="body-copy">Finish every look — hold, texture and shine, with plant-based ingredients that help protect damaged hair.</p>
+          <ul class="cat-list">
+            <li>Perfect Holding Spray <span>Instant make</span></li>
+            <li>Natural Holding Spray <span>Airy make</span></li>
+            <li>Dry Fix Wax <span>Matte texture</span></li>
+            <li>Shiny Pomade Wax <span>Wet texture</span></li>
+            <li>Amino Infuse Oil <span>Nourishing essence</span></li>
+            <li>Elastic Curl Cream <span>Moisture essence</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
   </div>
 </section>
 
