@@ -210,6 +210,23 @@ footer .copy{margin-top:30px}
   .now-playing{display:block}
   .now-playing a{display:inline-block;margin-top:12px}
 }
+
+/* ---------- instagram feed ---------- */
+.instagram{background:#fafafa}
+.ig-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:34px}
+.ig-head h2{font-family:Montserrat,sans-serif;font-size:clamp(28px,4vw,44px);margin:0;letter-spacing:.02em}
+.ig-head h2 span{background:linear-gradient(45deg,#feda75,#fa7e1e,#d62976,#962fbf,#4f5bd5);-webkit-background-clip:text;background-clip:text;color:transparent}
+.ig-head p{color:var(--muted);margin:8px 0 0}
+.btn-instagram{display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-radius:999px;color:#fff;font-family:Montserrat,sans-serif;font-weight:700;font-size:13px;letter-spacing:.06em;background:linear-gradient(45deg,#feda75,#fa7e1e,#d62976,#962fbf,#4f5bd5)}
+.btn-instagram:hover{filter:brightness(1.08)}
+.ig-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.ig-card{position:relative;display:block;overflow:hidden;border-radius:14px;background:#eee;aspect-ratio:4/5}
+.ig-card img{width:100%;height:100%;object-fit:cover;transition:transform .45s ease}
+.ig-card:hover img{transform:scale(1.05)}
+.ig-badge{position:absolute;top:12px;right:12px;width:34px;height:34px;border-radius:50%;background:rgba(0,0,0,.55);color:#fff;display:flex;align-items:center;justify-content:center;font-size:13px}
+.ig-caption{position:absolute;left:0;right:0;bottom:0;padding:38px 16px 14px;color:#fff;font-size:13.5px;line-height:1.45;background:linear-gradient(transparent,rgba(0,0,0,.72));opacity:0;transition:opacity .3s ease}
+.ig-card:hover .ig-caption,.ig-card:focus-visible .ig-caption{opacity:1}
+@media(max-width:760px){.ig-grid{grid-template-columns:repeat(2,1fr);gap:8px}.ig-caption{opacity:1;font-size:12px;padding:30px 10px 10px}}
 </style>
 </head>
 <body>
@@ -234,6 +251,7 @@ footer .copy{margin-top:30px}
     <a href="#products">PRODUCTS</a>
     <a href="#education">EDUCATION</a>
     <a href="#youtube">YOUTUBE</a>
+    <a href="#instagram">INSTAGRAM</a>
     <a href="#youtube">COLOR RECIPE</a>
     <a href="#distributor">PR CENTER</a>
     <a href="#contact" class="only-mobile">CONTACT US</a>
@@ -396,6 +414,58 @@ footer .copy{margin-top:30px}
           <span>Salon Tours</span><span>Product Explainers</span><span>Behind the Scenes</span>
         </div>
       </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- INSTAGRAM -->
+<section class="instagram" id="instagram">
+  <div class="wrap">
+    <div class="ig-head">
+      <div>
+        <h2>SASAKI on <span>Instagram</span></h2>
+        <p>Latest colour work, salon visits and product stories from <strong>@sasakipro_sgmy</strong> — Singapore &amp; Malaysia.</p>
+      </div>
+      <a class="btn-instagram" href="https://www.instagram.com/sasakipro_sgmy/" target="_blank" rel="noopener">Follow @sasakipro_sgmy</a>
+    </div>
+    <div class="ig-grid">
+      <a class="ig-card" href="https://www.instagram.com/reel/DhFmOxjBDVO/" target="_blank" rel="noopener" aria-label="Instagram post by @sasakipro_sgmy: A closer look at Sasaki 9-NIT.V. ✨">
+        <img src="assets/instagram/01-DhFmOxjBDVO.jpg" alt="A closer look at Sasaki 9-NIT.V. ✨" loading="lazy"><span class="ig-badge" aria-hidden="true">▶</span>
+        <span class="ig-caption">A closer look at Sasaki 9-NIT.V. ✨</span>
+      </a>
+      <a class="ig-card" href="https://www.instagram.com/p/Dg2BJHXSxjY/" target="_blank" rel="noopener" aria-label="Instagram post by @sasakipro_sgmy: Soft, muted beige blonde with a touch of ash. ✨">
+        <img src="assets/instagram/02-Dg2BJHXSxjY.jpg" alt="Soft, muted beige blonde with a touch of ash. ✨" loading="lazy">
+        <span class="ig-caption">Soft, muted beige blonde with a touch of ash. ✨</span>
+      </a>
+      <a class="ig-card" href="https://www.instagram.com/reel/Dg4uQHKBpK5/" target="_blank" rel="noopener" aria-label="Instagram post by @sasakipro_sgmy: Come along as we visit EXCEPTION DE Elin for a behind-the-scenes look at the salon, meet t">
+        <img src="assets/instagram/03-Dg4uQHKBpK5.jpg" alt="Come along as we visit EXCEPTION DE Elin for a behind-the-scenes look at the salon, meet t" loading="lazy"><span class="ig-badge" aria-hidden="true">▶</span>
+        <span class="ig-caption">Come along as we visit EXCEPTION DE Elin for a behind-the-scenes look at the salon, meet t</span>
+      </a>
+      <a class="ig-card" href="https://www.instagram.com/reel/DgzkmbNhqnn/" target="_blank" rel="noopener" aria-label="Instagram post by @sasakipro_sgmy: A beautiful balance of warmth and dimension. ✨">
+        <img src="assets/instagram/04-DgzkmbNhqnn.jpg" alt="A beautiful balance of warmth and dimension. ✨" loading="lazy"><span class="ig-badge" aria-hidden="true">▶</span>
+        <span class="ig-caption">A beautiful balance of warmth and dimension. ✨</span>
+      </a>
+      <a class="ig-card" href="https://www.instagram.com/p/Dgtw-6LSaS7/" target="_blank" rel="noopener" aria-label="Instagram post by @sasakipro_sgmy: Effortless elegance in every strand. ✨">
+        <img src="assets/instagram/05-Dgtw-6LSaS7.jpg" alt="Effortless elegance in every strand. ✨" loading="lazy">
+        <span class="ig-caption">Effortless elegance in every strand. ✨</span>
+      </a>
+      <a class="ig-card" href="https://www.instagram.com/reel/DgpUkp9hVto/" target="_blank" rel="noopener" aria-label="Instagram post by @sasakipro_sgmy: Bringing salons together through knowledge sharing and professional growth. ✂️">
+        <img src="assets/instagram/06-DgpUkp9hVto.jpg" alt="Bringing salons together through knowledge sharing and professional growth. ✂️" loading="lazy"><span class="ig-badge" aria-hidden="true">▶</span>
+        <span class="ig-caption">Bringing salons together through knowledge sharing and professional growth. ✂️</span>
+      </a>
+      <a class="ig-card" href="https://www.instagram.com/reel/DgkH5f8hpKG/" target="_blank" rel="noopener" aria-label="Instagram post by @sasakipro_sgmy: A closer look at Sasaki 9-YL. ✨">
+        <img src="assets/instagram/07-DgkH5f8hpKG.jpg" alt="A closer look at Sasaki 9-YL. ✨" loading="lazy"><span class="ig-badge" aria-hidden="true">▶</span>
+        <span class="ig-caption">A closer look at Sasaki 9-YL. ✨</span>
+      </a>
+      <a class="ig-card" href="https://www.instagram.com/p/DgZn2LFSyrJ/" target="_blank" rel="noopener" aria-label="Instagram post by @sasakipro_sgmy: A warm, luminous brown with a naturally radiant finish. ✨">
+        <img src="assets/instagram/08-DgZn2LFSyrJ.jpg" alt="A warm, luminous brown with a naturally radiant finish. ✨" loading="lazy">
+        <span class="ig-caption">A warm, luminous brown with a naturally radiant finish. ✨</span>
+      </a>
+      <a class="ig-card" href="https://www.instagram.com/reel/DgZ0tBPh01U/" target="_blank" rel="noopener" aria-label="Instagram post by @sasakipro_sgmy: Come along with us as we visit Suchehwa By Ted - Luxury Korean Hair Salon for a behind-the">
+        <img src="assets/instagram/09-DgZ0tBPh01U.jpg" alt="Come along with us as we visit Suchehwa By Ted - Luxury Korean Hair Salon for a behind-the" loading="lazy"><span class="ig-badge" aria-hidden="true">▶</span>
+        <span class="ig-caption">Come along with us as we visit Suchehwa By Ted - Luxury Korean Hair Salon for a behind-the</span>
+      </a>
     </div>
   </div>
 </section>
