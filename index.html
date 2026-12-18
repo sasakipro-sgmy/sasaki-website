@@ -11,6 +11,8 @@
     assets/product-oil.jpg       Support Oil 제품컷
     assets/styling.jpg           Styling 라인업컷
     assets/instagram/*.jpg       인스타 피드 9개 (각 게시물 링크와 짝)
+    assets/logo.png              헤더 로고 (투명 배경, 검정)
+    assets/logo-white.png        푸터 로고 (투명 배경, 아이보리)
 -->
 <head>
 <meta charset="utf-8">
@@ -45,9 +47,8 @@ header{position:fixed;inset:0 0 auto 0;z-index:60;background:rgba(246,243,238,.8
   backdrop-filter:blur(14px);border-bottom:1px solid rgba(20,19,16,.08)}
 .head{max-width:var(--wrap);margin:0 auto;padding:0 clamp(18px,4vw,40px);height:52px;
   display:flex;align-items:center;justify-content:space-between;gap:28px}
-.logo{line-height:1}
-.logo b{font-weight:600;font-size:15px;letter-spacing:.38em}
-.logo span{display:block;font-size:8px;letter-spacing:.58em;color:var(--muted);margin-top:4px}
+.logo{display:flex;align-items:center;line-height:1}
+.logo img{height:30px;width:auto}
 nav.main{display:flex;gap:clamp(18px,3vw,40px)}
 nav.main a{font-size:11px;font-weight:600;letter-spacing:.22em;padding:10px 0;position:relative}
 nav.main a::after{content:"";position:absolute;left:0;bottom:4px;height:1px;width:0;background:var(--bronze);transition:width .3s}
@@ -220,8 +221,8 @@ form button:disabled{opacity:.5;cursor:wait}
 
 /* footer */
 footer{background:var(--dark);color:#9d988e;padding:clamp(30px,4vh,46px) 0 28px}
-.foot-logo{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(32px,4.5vw,54px);
-  line-height:1;color:var(--ivory);font-weight:500;letter-spacing:.04em}
+.foot-logo{line-height:1}
+.foot-logo img{height:44px;width:auto}
 .foot-grid{display:flex;justify-content:space-between;gap:36px;flex-wrap:wrap;
   margin-top:24px;padding-top:20px;border-top:1px solid #33322e;font-size:13.5px;font-weight:300}
 .foot-grid p{margin:5px 0}
@@ -286,7 +287,7 @@ footer{background:var(--dark);color:#9d988e;padding:clamp(30px,4vh,46px) 0 28px}
 
 <header>
   <div class="head">
-    <a class="logo" href="#top" aria-label="SASAKI PROFESSIONAL"><b>SASAKI</b><span>PROFESSIONAL</span></a>
+    <a class="logo" href="#top" aria-label="SASAKI PROFESSIONAL"><img src="assets/logo.png" alt="SASAKI PROFESSIONAL"></a>
     <nav class="main" id="mainNav">
       <a href="#company">COMPANY</a>
       <a href="#products">PRODUCTS</a>
@@ -611,7 +612,7 @@ footer{background:var(--dark);color:#9d988e;padding:clamp(30px,4vh,46px) 0 28px}
 
 <footer>
   <div class="wrap">
-    <div class="foot-logo">SASAKI</div>
+    <div class="foot-logo"><img src="assets/logo-white.png" alt="SASAKI PROFESSIONAL"></div>
     <div class="foot-grid">
       <div>
         <p>SASAKIPRO (SG) PTE. LTD.</p>
