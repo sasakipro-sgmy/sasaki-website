@@ -279,24 +279,26 @@ footer{background:var(--dark);color:#9d988e;padding:clamp(30px,4vh,46px) 0 28px}
 .cat-wide{margin:6px 0 0;overflow:hidden}
 .cat-wide img{width:100%;aspect-ratio:21/8;max-height:180px;object-fit:cover}
 @media (max-width:920px){.cat-hero,.cat-hero.flip{grid-template-columns:1fr}.cat-gallery{grid-template-columns:repeat(2,1fr)}}
+nav.main a.active{color:var(--bronze)}
+.page-main{padding-top:52px}
 </style>
 </head>
 <body>
 
 <header>
   <div class="head">
-    <a class="logo" href="#top" aria-label="SASAKI PROFESSIONAL"><img src="assets/logo.png" alt="SASAKI PROFESSIONAL"></a>
+    <a class="logo" href="index.html" aria-label="SASAKI PROFESSIONAL"><img src="assets/logo.png" alt="SASAKI PROFESSIONAL"></a>
     <nav class="main" id="mainNav">
-      <a href="#company">COMPANY</a>
-      <a href="#products">PRODUCTS</a>
-      <a href="#education">EDUCATION</a>
-      <a href="#contact">CONTACT</a>
+      <a href="index.html" class="active">HOME</a>
+      <a href="about.html">ABOUT</a>
+      <a href="products.html">PRODUCTS</a>
+      <a href="education.html">EDUCATION</a>
+      <a href="contact.html">CONTACT</a>
     </nav>
     <span class="territory">SINGAPORE · MALAYSIA</span>
     <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
   </div>
 </header>
-
 <!-- HERO -->
 <div class="hero" id="top">
   <figure class="hero-slideshow" style="margin:0" aria-label="SASAKI Professional highlights">
@@ -313,154 +315,13 @@ footer{background:var(--dark);color:#9d988e;padding:clamp(30px,4vh,46px) 0 28px}
     <div class="rule"></div>
     <p class="sub">Colour, colour shampoo, care and styling for professional salons — supplied and taught by the exclusive distributor for Singapore and Malaysia.</p>
     <div class="hero-actions">
-      <a class="textlink" href="#products">View Products</a>
+      <a class="textlink" href="products.html">View Products</a>
       <a class="textlink plain" href="https://www.instagram.com/sasakipro_sgmy/" target="_blank" rel="noopener">Instagram @sasakipro_sgmy</a>
-      <a class="textlink plain" href="#youtube">YouTube</a>
+      <a class="textlink plain" href="index.html#youtube">YouTube</a>
     </div>
   </div>
 </div>
 
-
-<!-- ABOUT -->
-<section id="company">
-  <div class="wrap">
-    <div class="sec-head"><span class="index">01</span><h2>About <em>Us</em></h2><span class="line"></span></div>
-    <div class="about-grid">
-      <figure class="about-media" style="margin:0">
-        <img src="assets/about.jpg" alt="Cosmetic laboratory ingredients and formula samples">
-        <figcaption>FORMULA — COLOUR · CARE · STYLING</figcaption>
-      </figure>
-      <div>
-        <p class="statement">We are <em>SASAKIPRO (SG) PTE. LTD.</em> — the company behind SASAKI Professional in Singapore and Malaysia.</p>
-        <p class="body-copy">As the official exclusive distributor, we supply the full SASAKI colour, care and styling lines to professional salons in both countries.</p>
-        <p class="body-copy">We don't just supply products. We work with salon designers through education in colour, perm and care, so SASAKI products are used properly and the results show in the salon.</p>
-        <ul class="facts">
-          <li><b>COMPANY</b><span>SASAKIPRO (SG) PTE. LTD.</span></li>
-          <li><b>TERRITORY</b><span>Singapore · Malaysia — exclusive distribution</span></li>
-          <li><b>BUSINESS</b><span>Salon supply · Product education · Colour support</span></li>
-          <li><b>REPRESENTATIVE</b><span>Sangwoo Jeon</span></li>
-          <li><b>CONTACT</b><span><a href="mailto:hello@sasaki.com.sg">hello@sasaki.com.sg</a></span></li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- PRODUCTS : COLOUR / CARE / STYLING -->
-<section class="products" id="products">
-  <div class="wrap">
-    <div class="sec-head"><span class="index">02</span><h2>The <em>Collection</em></h2><span class="line"></span></div>
-
-    <!-- COLOUR -->
-    <div class="cat" id="colour">
-      <div class="cat-head"><span class="index">N°1</span><h3>Hair <em>Colour</em></h3><span class="line"></span></div>
-      <div class="cat-hero">
-        <figure><img src="assets/catalog/color-results.jpg" alt="SASAKI colour results — pink, blue, black, blonde and silver hair"></figure>
-        <div>
-          <p class="kind">Base · Look · Controller · Authentic</p>
-          <p class="body-copy">Over 30 naturally derived plant ingredients nourish the scalp and hair, help prevent damage and maintain oil–moisture balance — for vivid colour results and healthier hair.</p>
-          <ul class="cat-list">
-            <li>Base High Cover <span>Grey coverage</span></li>
-            <li>Look <span>Trend colour</span></li>
-            <li>Controller <span>Colour control</span></li>
-            <li>Authentic <span>White Night · Off The Black</span></li>
-            <li>Oxidiser <span>3% / 6% / 9%</span></li>
-          </ul>
-        </div>
-      </div>
-      <div class="cat-gallery">
-        <figure><img src="assets/catalog/color-violet.jpg" alt="Very Violet colour result"><figcaption>Very Violet</figcaption></figure>
-        <figure><img src="assets/catalog/color-ashviolet.jpg" alt="Ash Violet colour result"><figcaption>Ash Violet</figcaption></figure>
-        <figure><img src="assets/catalog/color-pink.jpg" alt="Pale Pink colour result"><figcaption>Pale Pink</figcaption></figure>
-        <figure><img src="assets/catalog/color-silver.jpg" alt="Silver Gray colour result"><figcaption>Silver Gray</figcaption></figure>
-      </div>
-      <figure class="cat-wide"><img src="assets/catalog/color-lineup.jpg" alt="SASAKI hair colour and oxidiser line-up"></figure>
-    </div>
-
-    <!-- CARE -->
-    <div class="cat" id="care">
-      <div class="cat-head"><span class="index">N°2</span><h3>Hair <em>Care</em></h3><span class="line"></span></div>
-      <div class="cat-hero flip">
-        <div>
-          <p class="kind">Nutrikey · Homepro</p>
-          <p class="body-copy">A support care line developed with over 30 plant-derived ingredients and the core nutrients damaged hair needs. Mildly acidic care for elastic, glossy, healthy hair texture — your KEY to better hair.</p>
-          <ul class="cat-list">
-            <li>Nutrikey Shampoo <span>pH 5.5</span></li>
-            <li>Nutrikey Treatment <span>pH 4.8</span></li>
-            <li>Homepro Care <span>Scalp · Anti Hair Loss</span></li>
-            <li>Scalp Support Oil <span>Moisture barrier</span></li>
-          </ul>
-        </div>
-        <figure><img src="assets/catalog/care-nutrikey.jpg" alt="SASAKI Nutrikey shampoo and treatment line-up"></figure>
-      </div>
-      <figure class="cat-wide"><img src="assets/catalog/care-homepro.jpg" alt="SASAKI Homepro home care line"></figure>
-    </div>
-
-    <!-- STYLING -->
-    <div class="cat" id="styling">
-      <div class="cat-head"><span class="index">N°3</span><h3><em>Styling</em></h3><span class="line"></span></div>
-      <div class="cat-hero">
-        <figure class="tall"><img src="assets/styling.jpg" alt="SASAKI styling — holding sprays, wax and essence"></figure>
-        <div>
-          <p class="kind">Spray · Wax · Essence</p>
-          <p class="body-copy">Finish every look — hold, texture and shine, with plant-based ingredients that help protect damaged hair.</p>
-          <ul class="cat-list">
-            <li>Perfect Holding Spray <span>Instant make</span></li>
-            <li>Natural Holding Spray <span>Airy make</span></li>
-            <li>Dry Fix Wax <span>Matte texture</span></li>
-            <li>Shiny Pomade Wax <span>Wet texture</span></li>
-            <li>Amino Infuse Oil <span>Nourishing essence</span></li>
-            <li>Elastic Curl Cream <span>Moisture essence</span></li>
-          </ul>
-        </div>
-      </div>
-    </div>
-
-    <!-- COLOUR SHAMPOO -->
-    <div class="cat" id="colour-shampoo">
-      <div class="cat-head"><span class="index">N°4</span><h3>Colour <em>Shampoo</em></h3><span class="line"></span></div>
-      <div class="cat-hero flip">
-        <div>
-          <p class="kind">Color Plus · Bubble-Type Color Shampoo</p>
-          <p class="body-copy">A bubble-type colour shampoo for even, smooth application. Plant-based oils help form a coating film on the hair surface — protecting damaged hair, improving colour retention and keeping colour vivid (pH 5.5).</p>
-          <ul class="cat-list">
-            <li>Color Plus Silver <span>300 g</span></li>
-            <li>Color Plus Coral <span>300 g</span></li>
-            <li>Color Plus Blue <span>300 g</span></li>
-            <li>Color Plus Red <span>300 g</span></li>
-            <li>Color Plus Pink <span>300 g</span></li>
-            <li>Color Plus Violet <span>300 g</span></li>
-            <li>Color Plus Brown <span>300 g</span></li>
-          </ul>
-        </div>
-        <figure class="contain"><img src="assets/catalog/color-shampoo.jpg" alt="SASAKI Color Plus bubble-type colour shampoo — Silver, Coral, Blue, Red, Pink, Violet and Brown"></figure>
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<!-- DISTRIBUTOR -->
-<section class="dist" id="distributor">
-  <div class="wrap">
-    <p class="eyebrow">03 — Exclusive Distributor</p>
-    <h2>SASAKI in Singapore<br>&amp; <em>Malaysia</em></h2>
-    <p class="body-copy">One official website for both countries. Salon supply, product education and colour recipe support — SASAKI Professional in Singapore and Malaysia is supplied through the official exclusive distributor.</p>
-    <div class="territories">
-      <div class="territory">
-        <div class="code">Sg.</div>
-        <h3>SINGAPORE</h3>
-        <p>Salon supply &amp; education across Singapore</p>
-      </div>
-      <div class="territory">
-        <div class="code">My.</div>
-        <h3>MALAYSIA</h3>
-        <p>Salon supply &amp; education across Malaysia</p>
-      </div>
-    </div>
-    <a class="textlink" href="#contact">Contact the Distributor</a>
-  </div>
-</section>
 
 <!-- YOUTUBE -->
 <section class="youtube" id="youtube">
@@ -569,42 +430,6 @@ footer{background:var(--dark);color:#9d988e;padding:clamp(30px,4vh,46px) 0 28px}
   </div>
 </section>
 
-<!-- EDUCATION + CONTACT -->
-<section class="contact-sec" id="education">
-  <div class="wrap">
-    <div class="sec-head"><span class="index">06</span><h2>Education <em>&amp; Contact</em></h2><span class="line"></span></div>
-    <div class="contact-grid">
-      <div>
-        <p class="statement">Learning to use the products properly <em>changes the result</em> in the salon.</p>
-        <p class="body-copy">Colour, perm and care — education is run for salons in Singapore and Malaysia.</p>
-        <ul class="edu-list">
-          <li><b>Colour</b><span>Design colour &amp; recipe education</span></li>
-          <li><b>Perm</b><span>Perm technique education</span></li>
-          <li><b>Care</b><span>Nutrikey care programme</span></li>
-        </ul>
-      </div>
-      <div id="contact">
-        <form id="inquiryForm" action="https://formsubmit.co/hello@sasaki.com.sg" method="POST">
-          <input type="hidden" name="_subject" value="[SASAKI SG/MY] Website inquiry">
-          <input type="hidden" name="_template" value="table">
-          <input type="hidden" name="_captcha" value="false">
-          <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
-          <label>Name<input name="name" required autocomplete="name"></label>
-          <label>Salon<input name="salon" autocomplete="organization"></label>
-          <label>Email<input name="email" type="email" required autocomplete="email"></label>
-          <label>Country
-            <select name="country"><option>Singapore</option><option>Malaysia</option><option>Other</option></select></label>
-          <label>Phone / WhatsApp<input name="phone" type="tel" autocomplete="tel"></label>
-          <label>Message<textarea name="message" required placeholder="Product supply / education inquiry"></textarea></label>
-          <button type="submit" id="inquirySubmit">Send Inquiry</button>
-          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
-          <p class="form-note">Your inquiry is sent directly to hello@sasaki.com.sg.</p>
-        </form>
-      </div>
-    </div>
-  </div>
-</section>
-
 <footer>
   <div class="wrap">
     <div class="foot-logo"><img src="assets/logo-white.png" alt="SASAKI PROFESSIONAL"></div>
@@ -625,7 +450,6 @@ footer{background:var(--dark);color:#9d988e;padding:clamp(30px,4vh,46px) 0 28px}
     <p class="copy">Copyright © 2026 SASAKI PROFESSIONAL. All rights reserved.</p>
   </div>
 </footer>
-
 <script>
 (function(){
   var burger=document.getElementById('burger'), nav=document.getElementById('mainNav');
@@ -644,7 +468,7 @@ footer{background:var(--dark);color:#9d988e;padding:clamp(30px,4vh,46px) 0 28px}
       nowMeta=document.getElementById('nowPlayingMeta'),
       nowLink=document.getElementById('nowPlayingLink'),
       playlist=document.getElementById('youtubePlaylist');
-  playlist.addEventListener('click',function(e){
+  if(playlist) playlist.addEventListener('click',function(e){
     var button=e.target.closest('button[data-video-id]');
     if(!button)return;
     var videoId=button.getAttribute('data-video-id');
@@ -665,7 +489,7 @@ footer{background:var(--dark);color:#9d988e;padding:clamp(30px,4vh,46px) 0 28px}
     formStatus.className='form-status show '+kind;
     formStatus.textContent=text;
   }
-  inquiryForm.addEventListener('submit',function(e){
+  if(inquiryForm) inquiryForm.addEventListener('submit',function(e){
     e.preventDefault();
     if(inquirySubmit.disabled)return;
     var f=new FormData(inquiryForm);
