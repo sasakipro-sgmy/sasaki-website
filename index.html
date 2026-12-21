@@ -57,8 +57,13 @@ nav.main a:hover::after{width:100%}
 .burger{display:none;width:44px;height:44px;font-size:22px}
 
 /* hero */
-.hero{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(20px,3vw,36px);
-  max-width:var(--wrap);margin:0 auto;padding:52px clamp(18px,4vw,40px) 0;max-height:480px}
+.hero{max-width:var(--wrap);margin:0 auto;padding:52px clamp(18px,4vw,40px) 0}
+.hero-slideshow{position:relative;overflow:hidden;aspect-ratio:1900/850;background:#111}
+.hero-slideshow img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;opacity:0;transition:opacity 1.2s ease}
+.hero-slideshow img.active{opacity:1}
+.hero-dots{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);display:flex;gap:8px;z-index:2}
+.hero-dots button{width:26px;height:3px;border:0;padding:0;background:rgba(255,255,255,.45);cursor:pointer}
+.hero-dots button.active{background:#fff}
 .hero-copy{display:flex;flex-direction:column;justify-content:center;
   padding:clamp(24px,4vh,40px) 0}
 .hero h1{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;
@@ -72,14 +77,7 @@ nav.main a:hover::after{width:100%}
 .textlink:hover{color:var(--bronze);border-color:var(--bronze)}
 .textlink.plain{border-color:var(--line);color:var(--muted)}
 .textlink.plain:hover{color:var(--ink)}
-.hero-media{position:relative;overflow:hidden;min-height:270px;max-height:428px}
-.hero-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;
-  filter:saturate(.88) contrast(1.02)}
-.hero-media figcaption{position:absolute;left:26px;bottom:22px;color:#fff;font-size:10px;
-  letter-spacing:.3em;font-weight:600;text-shadow:0 1px 12px rgba(0,0,0,.45)}
-.hero-media .vert{position:absolute;right:20px;top:50%;transform:translateY(-50%) rotate(90deg);
-  transform-origin:center;color:rgba(255,255,255,.9);font-size:10px;letter-spacing:.44em;font-weight:600;
-  text-shadow:0 1px 12px rgba(0,0,0,.4);white-space:nowrap}
+
 
 /* marquee */
 .strip{border-block:1px solid var(--line);padding:9px 0;overflow:hidden;background:var(--paper)}
@@ -238,9 +236,8 @@ footer{background:var(--dark);color:#9d988e;padding:clamp(30px,4vh,46px) 0 28px}
   nav.main a{padding:11px 0;border-bottom:1px solid var(--line)}
   .head .territory{display:none}
   .burger{display:block}
-  .hero{grid-template-columns:1fr;min-height:0}
-  .hero-media{min-height:32svh;max-height:300px;order:-1;margin-top:0}
-  .hero{padding-top:52px;max-height:none}
+  .hero{padding:52px 0 0}
+  .hero-dots{bottom:8px}
   .hero-copy{padding:26px clamp(18px,5vw,36px) 34px}
   .about-grid,.product,.contact-grid,.yt-grid{grid-template-columns:1fr}
   .product .media{order:-1}
@@ -302,6 +299,14 @@ footer{background:var(--dark);color:#9d988e;padding:clamp(30px,4vh,46px) 0 28px}
 
 <!-- HERO -->
 <div class="hero" id="top">
+  <figure class="hero-slideshow" style="margin:0" aria-label="SASAKI Professional highlights">
+    <img class="active" src="assets/hero-slide-1.jpg" alt="SASAKI Professional — Create with us">
+    <img src="assets/hero-slide-2.jpg" alt="Bring your salon to the next level with SASAKI Professional">
+    <div class="hero-dots" role="tablist" aria-label="Choose slide">
+      <button class="active" type="button" aria-label="Slide 1"></button>
+      <button type="button" aria-label="Slide 2"></button>
+    </div>
+  </figure>
   <div class="hero-copy">
     <p class="eyebrow">Official Site — Singapore &amp; Malaysia</p>
     <h1>SASAKI<br><em>Professional</em></h1>
@@ -313,11 +318,6 @@ footer{background:var(--dark);color:#9d988e;padding:clamp(30px,4vh,46px) 0 28px}
       <a class="textlink plain" href="#youtube">YouTube</a>
     </div>
   </div>
-  <figure class="hero-media" style="margin:0">
-    <img src="assets/hero.jpg" alt="Soft, muted beige blonde with a touch of ash — SASAKI colour work">
-    <figcaption>SASAKI COLOUR — SINGAPORE · MALAYSIA</figcaption>
-    <span class="vert" aria-hidden="true">EVERYDAY SOMETHING DIFFERENT</span>
-  </figure>
 </div>
 
 
@@ -705,6 +705,12 @@ footer{background:var(--dark);color:#9d988e;padding:clamp(30px,4vh,46px) 0 28px}
     });
   });
 })();
+</script>
+<script>
+(function(){var imgs=document.querySelectorAll('.hero-slideshow img'),dots=document.querySelectorAll('.hero-dots button'),i=0,timer;
+function show(n){i=(n+imgs.length)%imgs.length;imgs.forEach(function(im,k){im.classList.toggle('active',k===i)});dots.forEach(function(d,k){d.classList.toggle('active',k===i)})}
+function play(){if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;timer=setInterval(function(){show(i+1)},5000)}
+dots.forEach(function(d,k){d.addEventListener('click',function(){clearInterval(timer);show(k);play()})});play()})();
 </script>
 </body>
 </html>
