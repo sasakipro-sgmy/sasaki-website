@@ -300,6 +300,21 @@ nav.main a.active{color:var(--bronze)}
 .pcard p{font-size:12.5px;font-weight:300;color:var(--muted);line-height:1.55;margin:4px 0 0}
 .cat-cta{margin-top:clamp(16px,2.5vh,24px)}
 @media (max-width:640px){.pgrid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}}
+.pcard{cursor:pointer;transition:box-shadow .2s,transform .2s}
+.pcard:hover{box-shadow:0 10px 28px rgba(60,45,20,.14);transform:translateY(-2px)}
+.pmodal{position:fixed;inset:0;z-index:99;display:none;align-items:center;justify-content:center;padding:20px}
+.pmodal.open{display:flex}
+.pmodal-bg{position:absolute;inset:0;background:rgba(30,24,16,.55);backdrop-filter:blur(3px)}
+.pmodal-box{position:relative;background:#fff;max-width:760px;width:100%;max-height:90vh;overflow:auto;display:grid;grid-template-columns:1fr 1fr;box-shadow:0 24px 60px rgba(0,0,0,.25)}
+.pmodal-box img{width:100%;height:100%;object-fit:contain;background:#fff;aspect-ratio:1/1}
+.pmodal-info{padding:30px 30px 26px;display:flex;flex-direction:column;gap:8px}
+.pmodal-cat{font-size:10px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--bronze)}
+.pmodal-info h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:34px;line-height:1.05;margin:0}
+.pmodal-size{font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.pmodal-desc{font-size:15px;font-weight:300;color:var(--muted);line-height:1.7;margin:6px 0 0}
+.pmodal-cta{margin-top:auto;padding-top:18px}
+.pmodal-close{position:absolute;top:10px;right:12px;border:0;background:transparent;font-size:26px;line-height:1;cursor:pointer;color:#333;z-index:2}
+@media(max-width:640px){.pmodal-box{grid-template-columns:1fr}.pmodal-box img{aspect-ratio:1/1}}
 </style>
 <link rel="canonical" href="https://sasaki.com.sg/products.html">
 <meta property="og:type" content="website">
@@ -546,6 +561,45 @@ nav.main a.active{color:var(--bronze)}
 function show(n){i=(n+imgs.length)%imgs.length;imgs.forEach(function(im,k){im.classList.toggle('active',k===i)});dots.forEach(function(d,k){d.classList.toggle('active',k===i)})}
 function play(){if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;timer=setInterval(function(){show(i+1)},5000)}
 dots.forEach(function(d,k){d.addEventListener('click',function(){clearInterval(timer);show(k);play()})});play()})();
+</script>
+
+<div class="pmodal" id="pmodal" role="dialog" aria-modal="true" aria-label="Product details">
+  <div class="pmodal-bg" data-close></div>
+  <div class="pmodal-box">
+    <button class="pmodal-close" data-close aria-label="Close">&times;</button>
+    <img id="pm-img" src="" alt="">
+    <div class="pmodal-info">
+      <span class="pmodal-cat" id="pm-cat"></span>
+      <h3 id="pm-name"></h3>
+      <span class="pmodal-size" id="pm-size"></span>
+      <p class="pmodal-desc" id="pm-desc"></p>
+      <div class="pmodal-cta"><a class="textlink" href="contact.html">Salon enquiry &rarr;</a></div>
+    </div>
+  </div>
+</div>
+<script>
+(function(){
+  var m=document.getElementById('pmodal');
+  function close(){m.classList.remove('open');document.body.style.overflow='';}
+  document.querySelectorAll('.pcard').forEach(function(card){
+    card.setAttribute('tabindex','0');card.setAttribute('role','button');
+    function open(){
+      var img=card.querySelector('img'),cat=card.closest('.cat');
+      document.getElementById('pm-img').src=img.src;
+      document.getElementById('pm-img').alt=img.alt;
+      document.getElementById('pm-cat').textContent=cat?cat.querySelector('h3').textContent:'';
+      document.getElementById('pm-name').textContent=card.querySelector('h4').textContent;
+      var s=card.querySelector('.psize');
+      document.getElementById('pm-size').textContent=s?s.textContent:'';
+      document.getElementById('pm-desc').textContent=card.querySelector('p').textContent;
+      m.classList.add('open');document.body.style.overflow='hidden';
+    }
+    card.addEventListener('click',open);
+    card.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open();}});
+  });
+  m.querySelectorAll('[data-close]').forEach(function(el){el.addEventListener('click',close);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
+})();
 </script>
 </body>
 </html>
