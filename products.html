@@ -292,15 +292,14 @@ nav.main a.active{color:var(--bronze)}
 .pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(185px,1fr));gap:14px}
 .pgrid.shades{grid-template-columns:repeat(auto-fill,minmax(128px,1fr))}
 .pcard{background:#fff;border:1px solid var(--line);display:flex;flex-direction:column}
-.pcard .pimg{background:#fff;display:grid;place-items:center;height:215px;padding:16px 14px 6px}
-.pgrid.shades .pimg{height:185px}
-.pcard .pimg img{max-height:100%;width:auto;object-fit:contain}
+.pcard .pimg{background:#fff;aspect-ratio:1/1;overflow:hidden}
+.pcard .pimg img{width:100%;height:100%;object-fit:cover;display:block}
 .pcard .pbody{padding:10px 16px 16px;display:flex;flex-direction:column;gap:3px;flex:1}
 .pcard h4{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:21px;line-height:1.1;margin:0}
 .pcard .psize{font-size:10px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--bronze)}
 .pcard p{font-size:12.5px;font-weight:300;color:var(--muted);line-height:1.55;margin:4px 0 0}
 .cat-cta{margin-top:clamp(16px,2.5vh,24px)}
-@media (max-width:640px){.pgrid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}.pcard .pimg{height:180px}}
+@media (max-width:640px){.pgrid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}}
 </style>
 <link rel="canonical" href="https://sasaki.com.sg/products.html">
 <meta property="og:type" content="website">
