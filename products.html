@@ -18,7 +18,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
-<meta name="description" content="Explore Sasaki professional hair colour, Nutrikey care, Support Oil and styling — for salons in Singapore & Malaysia.">
+<meta name="description" content="Sasaki professional hair colour, Color Plus, Connect perm, Homepro CGC scalp care, Nutrikey, process support and styling — salon supply for Singapore & Malaysia.">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <title>Products | SASAKI PROFESSIONAL</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -281,17 +281,37 @@ footer{background:var(--dark);color:#9d988e;padding:clamp(30px,4vh,46px) 0 28px}
 @media (max-width:920px){.cat-hero,.cat-hero.flip{grid-template-columns:1fr}.cat-gallery{grid-template-columns:repeat(2,1fr)}}
 nav.main a.active{color:var(--bronze)}
 .page-main{padding-top:52px}
+
+/* product catalog grid */
+.cat-jump{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 clamp(10px,2vh,18px)}
+.cat-jump a{font-size:10.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;
+  padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:var(--ivory);transition:.25s}
+.cat-jump a:hover{color:var(--bronze);border-color:var(--bronze)}
+.cat{scroll-margin-top:66px}
+.cat-intro{color:#45423b;font-weight:300;font-size:13.5px;max-width:620px;margin:0 0 clamp(16px,2.5vh,24px)}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(185px,1fr));gap:14px}
+.pgrid.shades{grid-template-columns:repeat(auto-fill,minmax(128px,1fr))}
+.pcard{background:#fff;border:1px solid var(--line);display:flex;flex-direction:column}
+.pcard .pimg{background:#fff;display:grid;place-items:center;height:215px;padding:16px 14px 6px}
+.pgrid.shades .pimg{height:185px}
+.pcard .pimg img{max-height:100%;width:auto;object-fit:contain}
+.pcard .pbody{padding:10px 16px 16px;display:flex;flex-direction:column;gap:3px;flex:1}
+.pcard h4{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:21px;line-height:1.1;margin:0}
+.pcard .psize{font-size:10px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--bronze)}
+.pcard p{font-size:12.5px;font-weight:300;color:var(--muted);line-height:1.55;margin:4px 0 0}
+.cat-cta{margin-top:clamp(16px,2.5vh,24px)}
+@media (max-width:640px){.pgrid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}.pcard .pimg{height:180px}}
 </style>
 <link rel="canonical" href="https://sasaki.com.sg/products.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SASAKI PROFESSIONAL">
 <meta property="og:title" content="Products | SASAKI PROFESSIONAL">
-<meta property="og:description" content="Explore Sasaki professional hair colour, Nutrikey care, Support Oil and styling — for salons in Singapore & Malaysia.">
+<meta property="og:description" content="Sasaki professional hair colour, Color Plus, Connect perm, Homepro CGC scalp care, Nutrikey, process support and styling — salon supply for Singapore & Malaysia.">
 <meta property="og:url" content="https://sasaki.com.sg/products.html">
 <meta property="og:image" content="https://sasaki.com.sg/assets/hero-slide-1.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Products | SASAKI PROFESSIONAL">
-<meta name="twitter:description" content="Explore Sasaki professional hair colour, Nutrikey care, Support Oil and styling — for salons in Singapore & Malaysia.">
+<meta name="twitter:description" content="Sasaki professional hair colour, Color Plus, Connect perm, Homepro CGC scalp care, Nutrikey, process support and styling — salon supply for Singapore & Malaysia.">
 <meta name="twitter:image" content="https://sasaki.com.sg/assets/hero-slide-1.jpg">
 </head>
 <body>
@@ -312,97 +332,113 @@ nav.main a.active{color:var(--bronze)}
     <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
   </div>
 </header>
-<main class="page-main"><!-- PRODUCTS : COLOUR / CARE / STYLING -->
+<main class="page-main"><!-- PRODUCTS : FULL CATALOG -->
 <section class="products" id="products">
   <div class="wrap">
     <div class="sec-head"><span class="index">02</span><h2>The <em>Collection</em></h2><span class="line"></span></div>
-
-    <!-- COLOUR -->
-    <div class="cat" id="colour">
+    <p class="cat-intro">Professional salon supply for Singapore &amp; Malaysia. Products are supplied to salons — <a href="contact.html" style="border-bottom:1px solid var(--line)">enquire for pricing and stocking</a>.</p>
+    <nav class="cat-jump" aria-label="Product categories">
+      <a href="#hair-colour">Hair Colour</a>
+      <a href="#colour-support">Color Plus</a>
+      <a href="#connect">Connect Perm</a>
+      <a href="#homepro">Homepro CGC</a>
+      <a href="#nutrikey">Nutrikey</a>
+      <a href="#process-support">Process Support</a>
+      <a href="#styling">Styling</a>
+    </nav>
+    <div class="cat" id="hair-colour">
       <div class="cat-head"><span class="index">N°1</span><h3>Hair <em>Colour</em></h3><span class="line"></span></div>
-      <div class="cat-hero">
-        <figure><img src="assets/catalog/color-results.jpg" alt="SASAKI colour results — pink, blue, black, blonde and silver hair"></figure>
-        <div>
-          <p class="kind">Base · Look · Controller · Authentic</p>
-          <p class="body-copy">Over 30 naturally derived plant ingredients nourish the scalp and hair, help prevent damage and maintain oil–moisture balance — for vivid colour results and healthier hair.</p>
-          <ul class="cat-list">
-            <li>Base High Cover <span>Grey coverage</span></li>
-            <li>Look <span>Trend colour</span></li>
-            <li>Controller <span>Colour control</span></li>
-            <li>Authentic <span>White Night · Off The Black</span></li>
-            <li>Oxidiser <span>3% / 6% / 9%</span></li>
-          </ul>
-        </div>
+      <p class="cat-intro">Base, Look, Controller and Authentic — professional colour with a fragrance-free LSE formula, plus developers and bleach. See the Colour Chart and Colour Recipe tabs for shades and formulas.</p>
+      <div class="pgrid ">
+        <article class="pcard"><div class="pimg"><img src="assets/products/hair-colour/base.jpg" alt="SASAKI Base" loading="lazy"></div><div class="pbody"><h4>Base</h4><span class="psize">120 g</span><p>Grey-coverage colour range — Speed, Brown and Colored lines.</p></div></article>
+        <article class="pcard"><div class="pimg"><img src="assets/products/hair-colour/base-high-cover.jpg" alt="SASAKI Base High Cover" loading="lazy"></div><div class="pbody"><h4>Base High Cover</h4><span class="psize">120 g</span><p>The next level of grey coverage.</p></div></article>
+        <article class="pcard"><div class="pimg"><img src="assets/products/hair-colour/look-mint.jpg" alt="SASAKI Look" loading="lazy"></div><div class="pbody"><h4>Look</h4><span class="psize">120 g</span><p>Fashion and trend colour.</p></div></article>
+        <article class="pcard"><div class="pimg"><img src="assets/products/hair-colour/controller.jpg" alt="SASAKI Controller" loading="lazy"></div><div class="pbody"><h4>Controller</h4><span class="psize">120 g</span><p>Booster colour — Clear, Blue, Green, Yellow, Orange, Red, Violet, Pink, Ash.</p></div></article>
+        <article class="pcard"><div class="pimg"><img src="assets/products/hair-colour/authentic.jpg" alt="SASAKI Authentic" loading="lazy"></div><div class="pbody"><h4>Authentic</h4><span class="psize">120 g</span><p>Deep, vivid and distinctive — Gravity Gray, Space Gray, Blue Moon, Nitro Violet, White Night and more.</p></div></article>
+        <article class="pcard"><div class="pimg"><img src="assets/products/hair-colour/authentic-off-the-black.jpg" alt="SASAKI Authentic Off The Black" loading="lazy"></div><div class="pbody"><h4>Authentic Off The Black</h4><span class="psize">120 g</span><p>The deepest black in the Authentic line.</p></div></article>
+        <article class="pcard"><div class="pimg"><img src="assets/products/hair-colour/ash-powder-bleach.jpg" alt="SASAKI Ash+ Powder Bleach" loading="lazy"></div><div class="pbody"><h4>Ash+ Powder Bleach</h4><span class="psize">500 g</span><p>Dust-free powder bleach with an easy-mix texture.</p></div></article>
+        <article class="pcard"><div class="pimg"><img src="assets/products/hair-colour/developer-6.jpg" alt="SASAKI Color Developer" loading="lazy"></div><div class="pbody"><h4>Color Developer</h4><span class="psize">3% / 6% / 9% / 12% · 1500 g</span><p>Oxidiser for the Base, Look and Controller ranges.</p></div></article>
+        <article class="pcard"><div class="pimg"><img src="assets/products/hair-colour/authentic-developer-6-3.jpg" alt="SASAKI Authentic Developer" loading="lazy"></div><div class="pbody"><h4>Authentic Developer</h4><span class="psize">2.7% / 6.3% · 1500 g</span><p>Dedicated oxidiser for the Authentic line.</p></div></article>
       </div>
-      <div class="cat-gallery">
-        <figure><img src="assets/catalog/color-violet.jpg" alt="Very Violet colour result"><figcaption>Very Violet</figcaption></figure>
-        <figure><img src="assets/catalog/color-ashviolet.jpg" alt="Ash Violet colour result"><figcaption>Ash Violet</figcaption></figure>
-        <figure><img src="assets/catalog/color-pink.jpg" alt="Pale Pink colour result"><figcaption>Pale Pink</figcaption></figure>
-        <figure><img src="assets/catalog/color-silver.jpg" alt="Silver Gray colour result"><figcaption>Silver Gray</figcaption></figure>
-      </div>
-      <figure class="cat-wide"><img src="assets/catalog/color-lineup.jpg" alt="SASAKI hair colour and oxidiser line-up"></figure>
+      <p class="cat-cta"><a class="textlink" href="contact.html">Salon enquiry →</a></p>
     </div>
-
-    <!-- CARE -->
-    <div class="cat" id="care">
-      <div class="cat-head"><span class="index">N°2</span><h3>Hair <em>Care</em></h3><span class="line"></span></div>
-      <div class="cat-hero flip">
-        <div>
-          <p class="kind">Nutrikey · Homepro</p>
-          <p class="body-copy">A support care line developed with over 30 plant-derived ingredients and the core nutrients damaged hair needs. Mildly acidic care for elastic, glossy, healthy hair texture — your KEY to better hair.</p>
-          <ul class="cat-list">
-            <li>Nutrikey Shampoo <span>pH 5.5</span></li>
-            <li>Nutrikey Treatment <span>pH 4.8</span></li>
-            <li>Homepro Care <span>Scalp · Anti Hair Loss</span></li>
-            <li>Scalp Support Oil <span>Moisture barrier</span></li>
-          </ul>
-        </div>
-        <figure><img src="assets/catalog/care-nutrikey.jpg" alt="SASAKI Nutrikey shampoo and treatment line-up"></figure>
+    <div class="cat" id="colour-support">
+      <div class="cat-head"><span class="index">N°2</span><h3>Colour Support — <em>Color Plus</em></h3><span class="line"></span></div>
+      <p class="cat-intro">Color Plus Macaron, a bubble-type colour shampoo for even, smooth application. Plant-based oils help form a coating film that protects damaged hair and keeps colour vivid (pH 5.5).</p>
+      <div class="pgrid shades">
+        <article class="pcard"><div class="pimg"><img src="assets/products/colour-support/color-plus-silver.jpg" alt="SASAKI Color Plus Silver" loading="lazy"></div><div class="pbody"><h4>Color Plus Silver</h4><span class="psize">300 ml</span><p>Bubble-type colour shampoo.</p></div></article>
+        <article class="pcard"><div class="pimg"><img src="assets/products/colour-support/color-plus-coral.jpg" alt="SASAKI Color Plus Coral" loading="lazy"></div><div class="pbody"><h4>Color Plus Coral</h4><span class="psize">300 ml</span><p>Bubble-type colour shampoo.</p></div></article>
+        <article class="pcard"><div class="pimg"><img src="assets/products/colour-support/color-plus-blue.jpg" alt="SASAKI Color Plus Blue" loading="lazy"></div><div class="pbody"><h4>Color Plus Blue</h4><span class="psize">300 ml</span><p>Bubble-type colour shampoo.</p></div></article>
+        <article class="pcard"><div class="pimg"><img src="assets/products/colour-support/color-plus-red.jpg" alt="SASAKI Color Plus Red" loading="lazy"></div><div class="pbody"><h4>Color Plus Red</h4><span class="psize">300 ml</span><p>Bubble-type colour shampoo.</p></div></article>
+        <article class="pcard"><div class="pimg"><img src="assets/products/colour-support/color-plus-pink.jpg" alt="SASAKI Color Plus Pink" loading="lazy"></div><div class="pbody"><h4>Color Plus Pink</h4><span class="psize">300 ml</span><p>Bubble-type colour shampoo.</p></div></article>
+        <article class="pcard"><div class="pimg"><img src="assets/products/colour-support/color-plus-violet.jpg" alt="SASAKI Color Plus Violet" loading="lazy"></div><div class="pbody"><h4>Color Plus Violet</h4><span class="psize">300 ml</span><p>Bubble-type colour shampoo.</p></div></article>
+        <article class="pcard"><div class="pimg"><img src="assets/products/colour-support/color-plus-brown.jpg" alt="SASAKI Color Plus Brown" loading="lazy"></div><div class="pbody"><h4>Color Plus Brown</h4><span class="psize">300 ml</span><p>Bubble-type colour shampoo.</p></div></article>
       </div>
-      <figure class="cat-wide"><img src="assets/catalog/care-homepro.jpg" alt="SASAKI Homepro home care line"></figure>
+      <p class="cat-cta"><a class="textlink" href="contact.html">Salon enquiry →</a></p>
     </div>
-
-    <!-- STYLING -->
+    <div class="cat" id="connect">
+      <div class="cat-head"><span class="index">N°3</span><h3>Connect <em>Perm</em></h3><span class="line"></span></div>
+      <p class="cat-intro">Connect Absolute Values — the Pro perm system. “Beyond limits, protect the core,” built on quinone crosslinking reaction technology.</p>
+      <div class="pgrid ">
+        <article class="pcard"><div class="pimg"><img src="assets/products/connect/pro-h1-400.jpg" alt="SASAKI Pro Agent 1 — H1 / D1 / N1" loading="lazy"></div><div class="pbody"><h4>Pro Agent 1 — H1 / D1 / N1</h4><span class="psize">150–500 ml</span><p>First agent by hair type: H1 healthy, D1 damaged, N1 neutral.</p></div></article>
+        <article class="pcard"><div class="pimg"><img src="assets/products/connect/pro-c2-1000.jpg" alt="SASAKI Pro C2 Cream" loading="lazy"></div><div class="pbody"><h4>Pro C2 Cream</h4><span class="psize">1000 ml</span><p>Second agent, cream type.</p></div></article>
+        <article class="pcard"><div class="pimg"><img src="assets/products/connect/pro-l2-1000.jpg" alt="SASAKI Pro L2 Liquid" loading="lazy"></div><div class="pbody"><h4>Pro L2 Liquid</h4><span class="psize">150 ml / 1000 ml</span><p>Second agent, liquid type.</p></div></article>
+        <article class="pcard"><div class="pimg"><img src="assets/products/connect/pro-n2-500.jpg" alt="SASAKI Pro N2 Neutral" loading="lazy"></div><div class="pbody"><h4>Pro N2 Neutral</h4><span class="psize">150 ml / 500 ml</span><p>Second agent for neutral hair.</p></div></article>
+        <article class="pcard"><div class="pimg"><img src="assets/products/connect/pro-down-perm.jpg" alt="SASAKI Pro Down Perm" loading="lazy"></div><div class="pbody"><h4>Pro Down Perm</h4><span class="psize">400 g</span><p>Down perm for controlled, natural fall.</p></div></article>
+        <article class="pcard"><div class="pimg"><img src="assets/products/connect/after-500.jpg" alt="SASAKI Connect After" loading="lazy"></div><div class="pbody"><h4>Connect After</h4><span class="psize">500 ml</span><p>After-care for healthy gloss and softness.</p></div></article>
+      </div>
+      <p class="cat-cta"><a class="textlink" href="contact.html">Salon enquiry →</a></p>
+    </div>
+    <div class="cat" id="homepro">
+      <div class="cat-head"><span class="index">N°4</span><h3>Homepro <em>CGC Scalp Care</em></h3><span class="line"></span></div>
+      <p class="cat-intro">CGC Colorgram Care — scalp and hair care by colour code: balance, anti-hairloss, sensitive, damage and spa cleansing.</p>
+      <div class="pgrid ">
+        <article class="pcard"><div class="pimg"><img src="assets/products/homepro/cgc-green-shampoo.jpg" alt="SASAKI Balance Scalp Green Shampoo" loading="lazy"></div><div class="pbody"><h4>Balance Scalp Green Shampoo</h4><span class="psize">500 g</span><p>Daily balance care for the scalp.</p></div></article>
+        <article class="pcard"><div class="pimg"><img src="assets/products/homepro/cgc-black-set.jpg" alt="SASAKI Anti-Hairloss Black" loading="lazy"></div><div class="pbody"><h4>Anti-Hairloss Black</h4><span class="psize">Shampoo 500 g · Tonic 120 ml</span><p>Black shampoo and tonic for hair-loss care.</p></div></article>
+        <article class="pcard"><div class="pimg"><img src="assets/products/homepro/cgc-orange-set.jpg" alt="SASAKI Sensitive Scalp Orange" loading="lazy"></div><div class="pbody"><h4>Sensitive Scalp Orange</h4><span class="psize">Shampoo 500 g · Tonic 120 ml</span><p>Gentle care for sensitive scalps.</p></div></article>
+        <article class="pcard"><div class="pimg"><img src="assets/products/homepro/cgc-yellow-set.jpg" alt="SASAKI Damage Hair Yellow" loading="lazy"></div><div class="pbody"><h4>Damage Hair Yellow</h4><span class="psize">Shampoo 500 g · Mask 500 ml</span><p>Repair care for damaged hair.</p></div></article>
+        <article class="pcard"><div class="pimg"><img src="assets/products/homepro/cgc-purple-mask-1000.jpg" alt="SASAKI S&amp;H Purple Mask" loading="lazy"></div><div class="pbody"><h4>S&amp;H Purple Mask</h4><span class="psize">600 ml / 1000 ml</span><p>Scalp and hair mask treatment.</p></div></article>
+        <article class="pcard"><div class="pimg"><img src="assets/products/homepro/cgc-blue-shampoo.jpg" alt="SASAKI Spa Cleansing Blue Shampoo" loading="lazy"></div><div class="pbody"><h4>Spa Cleansing Blue Shampoo</h4><span class="psize">200 g</span><p>Deep spa cleansing for scalp and hair.</p></div></article>
+        <article class="pcard"><div class="pimg"><img src="assets/products/homepro/cgc-beautiful-cloud.jpg" alt="SASAKI Beautiful Cloud" loading="lazy"></div><div class="pbody"><h4>Beautiful Cloud</h4><span class="psize">200 ml</span><p>Light, airy finishing care.</p></div></article>
+      </div>
+      <p class="cat-cta"><a class="textlink" href="contact.html">Salon enquiry →</a></p>
+    </div>
+    <div class="cat" id="nutrikey">
+      <div class="cat-head"><span class="index">N°5</span><h3><em>Nutrikey</em></h3><span class="line"></span></div>
+      <p class="cat-intro">Delicate and intensive care developed with 30 plant-derived ingredients — daily care for all hair types, and your key to better hair.</p>
+      <div class="pgrid ">
+        <article class="pcard"><div class="pimg"><img src="assets/products/nutrikey/shampoo-750.jpg" alt="SASAKI Nutrikey Shampoo" loading="lazy"></div><div class="pbody"><h4>Nutrikey Shampoo</h4><span class="psize">320 g / 750 g</span><p>Mildly acidic daily shampoo (pH 5.5).</p></div></article>
+        <article class="pcard"><div class="pimg"><img src="assets/products/nutrikey/root-plus-shampoo-750.jpg" alt="SASAKI Nutrikey Root Plus Shampoo" loading="lazy"></div><div class="pbody"><h4>Nutrikey Root Plus Shampoo</h4><span class="psize">750 g</span><p>Root care shampoo for thinning hair.</p></div></article>
+        <article class="pcard"><div class="pimg"><img src="assets/products/nutrikey/treatment-450.jpg" alt="SASAKI Nutrikey Treatment" loading="lazy"></div><div class="pbody"><h4>Nutrikey Treatment</h4><span class="psize">320 ml / 450 ml · Refill 2000 g</span><p>Intensive treatment for elastic, glossy hair (pH 4.8).</p></div></article>
+        <article class="pcard"><div class="pimg"><img src="assets/products/nutrikey/absolute-hydro-damage-hair-pack.jpg" alt="SASAKI Absolute Hydro Damage Hair Pack" loading="lazy"></div><div class="pbody"><h4>Absolute Hydro Damage Hair Pack</h4><span class="psize">400</span><p>Hydro care pack for damaged hair.</p></div></article>
+      </div>
+      <p class="cat-cta"><a class="textlink" href="contact.html">Salon enquiry →</a></p>
+    </div>
+    <div class="cat" id="process-support">
+      <div class="cat-head"><span class="index">N°6</span><h3>Process <em>Support</em></h3><span class="line"></span></div>
+      <p class="cat-intro">In-salon support for colour and perm services — protection, gloss and softness at every step.</p>
+      <div class="pgrid ">
+        <article class="pcard"><div class="pimg"><img src="assets/products/process-support/color-remover.jpg" alt="SASAKI Color Remover" loading="lazy"></div><div class="pbody"><h4>Color Remover</h4><span class="psize">200 ml</span><p>For vivid, fresh colour expression.</p></div></article>
+        <article class="pcard"><div class="pimg"><img src="assets/products/process-support/connect-bond-300.jpg" alt="SASAKI Connect Bond" loading="lazy"></div><div class="pbody"><h4>Connect Bond</h4><span class="psize">35 / 300 ml</span><p>Provides healthy gloss and softness.</p></div></article>
+        <article class="pcard"><div class="pimg"><img src="assets/products/process-support/ppt-multi-care.jpg" alt="SASAKI P.P.T Multi Care" loading="lazy"></div><div class="pbody"><h4>P.P.T Multi Care</h4><span class="psize">300 g</span><p>Spray care for healthy shine and softness.</p></div></article>
+        <article class="pcard"><div class="pimg"><img src="assets/products/process-support/scalp-support-oil-spray.jpg" alt="SASAKI Scalp Support Oil Spray" loading="lazy"></div><div class="pbody"><h4>Scalp Support Oil Spray</h4><span class="psize">250 ml</span><p>Protects delicate scalps during services.</p></div></article>
+      </div>
+      <p class="cat-cta"><a class="textlink" href="contact.html">Salon enquiry →</a></p>
+    </div>
     <div class="cat" id="styling">
-      <div class="cat-head"><span class="index">N°3</span><h3><em>Styling</em></h3><span class="line"></span></div>
-      <div class="cat-hero">
-        <figure class="tall"><img src="assets/styling.jpg" alt="SASAKI styling — holding sprays, wax and essence"></figure>
-        <div>
-          <p class="kind">Spray · Wax · Essence</p>
-          <p class="body-copy">Finish every look — hold, texture and shine, with plant-based ingredients that help protect damaged hair.</p>
-          <ul class="cat-list">
-            <li>Perfect Holding Spray <span>Instant make</span></li>
-            <li>Natural Holding Spray <span>Airy make</span></li>
-            <li>Dry Fix Wax <span>Matte texture</span></li>
-            <li>Shiny Pomade Wax <span>Wet texture</span></li>
-            <li>Amino Infuse Oil <span>Nourishing essence</span></li>
-            <li>Elastic Curl Cream <span>Moisture essence</span></li>
-          </ul>
-        </div>
+      <div class="cat-head"><span class="index">N°7</span><h3>Styling &amp; <em>Essence</em></h3><span class="line"></span></div>
+      <p class="cat-intro">Finish every look — hold, texture and shine, with amino acids and plant oils that help protect damaged hair.</p>
+      <div class="pgrid ">
+        <article class="pcard"><div class="pimg"><img src="assets/products/styling/amino-infusion-milk-essence.jpg" alt="SASAKI Amino Infuse Milk Essence" loading="lazy"></div><div class="pbody"><h4>Amino Infuse Milk Essence</h4><span class="psize">150 g</span><p>Nourishing moisture essence with 17 amino acids — moist, lively texture.</p></div></article>
+        <article class="pcard"><div class="pimg"><img src="assets/products/styling/lumiere-oil-essence.jpg" alt="SASAKI Lumiere Nourishing Oil Essence" loading="lazy"></div><div class="pbody"><h4>Lumiere Nourishing Oil Essence</h4><span class="psize">130 ml</span><p>Natural oil complex coating film for smoother, softer hair.</p></div></article>
+        <article class="pcard"><div class="pimg"><img src="assets/products/styling/elastic-enhansing-curl-cream.jpg" alt="SASAKI Elastic Enhancing Curl Cream" loading="lazy"></div><div class="pbody"><h4>Elastic Enhancing Curl Cream</h4><span class="psize">150 ml</span><p>Essential moisture cream for lively waves.</p></div></article>
+        <article class="pcard"><div class="pimg"><img src="assets/products/styling/natural-holding-spray.jpg" alt="SASAKI Natural Holding Spray" loading="lazy"></div><div class="pbody"><h4>Natural Holding Spray</h4><p>Airy Make formula, setting ~40% — elastic hold all day.</p></div></article>
+        <article class="pcard"><div class="pimg"><img src="assets/products/styling/perfect-holding-spray.jpg" alt="SASAKI Perfect Holding Spray" loading="lazy"></div><div class="pbody"><h4>Perfect Holding Spray</h4><p>Instant Make formula, setting ~90% — fast, firm fix.</p></div></article>
+        <article class="pcard"><div class="pimg"><img src="assets/products/styling/dry-fix-wax.jpg" alt="SASAKI Dry Fix Wax" loading="lazy"></div><div class="pbody"><h4>Dry Fix Wax</h4><span class="psize">100 g</span><p>Cream-to-matte formula with high setting power.</p></div></article>
+        <article class="pcard"><div class="pimg"><img src="assets/products/styling/shiny-pomade-wax.jpg" alt="SASAKI Shiny Pomade Wax" loading="lazy"></div><div class="pbody"><h4>Shiny Pomade Wax</h4><span class="psize">100 g</span><p>Shape-memory formula, setting ~40%, with shine.</p></div></article>
       </div>
+      <p class="cat-cta"><a class="textlink" href="contact.html">Salon enquiry →</a></p>
     </div>
-
-    <!-- COLOUR SHAMPOO -->
-    <div class="cat" id="colour-shampoo">
-      <div class="cat-head"><span class="index">N°4</span><h3>Colour <em>Shampoo</em></h3><span class="line"></span></div>
-      <div class="cat-hero flip">
-        <div>
-          <p class="kind">Color Plus · Bubble-Type Color Shampoo</p>
-          <p class="body-copy">A bubble-type colour shampoo for even, smooth application. Plant-based oils help form a coating film on the hair surface — protecting damaged hair, improving colour retention and keeping colour vivid (pH 5.5).</p>
-          <ul class="cat-list">
-            <li>Color Plus Silver <span>300 g</span></li>
-            <li>Color Plus Coral <span>300 g</span></li>
-            <li>Color Plus Blue <span>300 g</span></li>
-            <li>Color Plus Red <span>300 g</span></li>
-            <li>Color Plus Pink <span>300 g</span></li>
-            <li>Color Plus Violet <span>300 g</span></li>
-            <li>Color Plus Brown <span>300 g</span></li>
-          </ul>
-        </div>
-        <figure class="contain"><img src="assets/catalog/color-shampoo.jpg" alt="SASAKI Color Plus bubble-type colour shampoo — Silver, Coral, Blue, Red, Pink, Violet and Brown"></figure>
-      </div>
-    </div>
-
   </div>
 </section>
 
