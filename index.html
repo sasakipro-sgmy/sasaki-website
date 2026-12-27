@@ -59,8 +59,12 @@ nav.main a:hover::after{width:100%}
 /* hero */
 .hero{max-width:var(--wrap);margin:0 auto;padding:52px clamp(18px,4vw,40px) 0}
 .hero-slideshow{position:relative;overflow:hidden;aspect-ratio:1900/850;background:#111}
-.hero-slideshow img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;opacity:0;transition:opacity 1.2s ease}
-.hero-slideshow img.active{opacity:1}
+.hero-slide{position:absolute;inset:0;opacity:0;transition:opacity 1.2s ease;pointer-events:none}
+.hero-slide.active{opacity:1;pointer-events:auto}
+.hero-slide img{width:100%;height:100%;object-fit:cover;object-position:center;display:block}
+.hero-arrow{position:absolute;top:50%;transform:translateY(-50%);z-index:3;width:44px;height:44px;border:0;border-radius:50%;background:rgba(20,16,10,.35);color:#fff;font-size:26px;line-height:1;cursor:pointer;display:grid;place-items:center;transition:background .2s}
+.hero-arrow:hover{background:rgba(20,16,10,.6)}
+.hero-prev{left:14px}.hero-next{right:14px}
 .hero-dots{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);display:flex;gap:8px;z-index:2}
 .hero-dots button{width:26px;height:3px;border:0;padding:0;background:rgba(255,255,255,.45);cursor:pointer}
 .hero-dots button.active{background:#fff}
@@ -315,11 +319,13 @@ nav.main a.active{color:var(--bronze)}
 <!-- HERO -->
 <div class="hero" id="top">
   <figure class="hero-slideshow" style="margin:0" aria-label="SASAKI Professional highlights">
-    <img class="active" src="assets/hero-slide-1.jpg" alt="SASAKI Professional — Create with us">
-    <img src="assets/hero-slide-2.jpg" alt="Bring your salon to the next level with SASAKI Professional">
-    <img src="assets/hero-slide-3.jpg" alt="NEW Authentic — SASAKI high performance color. Deep, vivid, distinctive">
-    <img src="assets/hero-slide-4.jpg" alt="CGC Scalp — Revitalize your scalp">
-    <img src="assets/hero-slide-5.jpg" alt="Nutrikey — developed with 30 kinds of plant-derived ingredients">
+    <a class="hero-slide active" href="colour-chart.html"><img src="assets/hero-slide-1.jpg" alt="SASAKI Professional — Create with us"></a>
+    <a class="hero-slide " href="products.html"><img src="assets/hero-slide-2.jpg" alt="Bring your salon to the next level with SASAKI Professional"></a>
+    <a class="hero-slide " href="products.html#hair-colour"><img src="assets/hero-slide-3.jpg" alt="NEW Authentic — SASAKI high performance color. Deep, vivid, distinctive"></a>
+    <a class="hero-slide " href="products.html#homepro"><img src="assets/hero-slide-4.jpg" alt="CGC Scalp — Revitalize your scalp"></a>
+    <a class="hero-slide " href="products.html#nutrikey"><img src="assets/hero-slide-5.jpg" alt="Nutrikey — developed with 30 kinds of plant-derived ingredients"></a>
+    <button class="hero-arrow hero-prev" type="button" aria-label="Previous slide">&#8249;</button>
+    <button class="hero-arrow hero-next" type="button" aria-label="Next slide">&#8250;</button>
     <div class="hero-dots" role="tablist" aria-label="Choose slide">
       <button class="active" type="button" aria-label="Slide 1"></button>
       <button type="button" aria-label="Slide 2"></button>
@@ -550,10 +556,10 @@ nav.main a.active{color:var(--bronze)}
 })();
 </script>
 <script>
-(function(){var imgs=document.querySelectorAll('.hero-slideshow img'),dots=document.querySelectorAll('.hero-dots button'),i=0,timer;
+(function(){var imgs=document.querySelectorAll('.hero-slide'),dots=document.querySelectorAll('.hero-dots button'),i=0,timer;
 function show(n){i=(n+imgs.length)%imgs.length;imgs.forEach(function(im,k){im.classList.toggle('active',k===i)});dots.forEach(function(d,k){d.classList.toggle('active',k===i)})}
 function play(){if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;timer=setInterval(function(){show(i+1)},5000)}
-dots.forEach(function(d,k){d.addEventListener('click',function(){clearInterval(timer);show(k);play()})});play()})();
+dots.forEach(function(d,k){d.addEventListener('click',function(){clearInterval(timer);show(k);play()})});document.querySelector('.hero-prev').addEventListener('click',function(){clearInterval(timer);show(i-1);play()});document.querySelector('.hero-next').addEventListener('click',function(){clearInterval(timer);show(i+1);play()});play()})();
 </script>
 </body>
 </html>
