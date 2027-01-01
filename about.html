@@ -279,6 +279,33 @@ footer{background:var(--dark);color:#9d988e;padding:clamp(30px,4vh,46px) 0 28px}
 .cat-wide{margin:6px 0 0;overflow:hidden}
 .cat-wide img{width:100%;aspect-ratio:21/8;max-height:180px;object-fit:cover}
 @media (max-width:920px){.cat-hero,.cat-hero.flip{grid-template-columns:1fr}.cat-gallery{grid-template-columns:repeat(2,1fr)}}
+/* team — light, matches other pages; full portraits */
+.team-sec{background:var(--paper);border-block:1px solid var(--line)}
+.team-intro{margin:-8px 0 0;max-width:560px;font-weight:300;font-size:14.5px;line-height:1.75;color:#45423b}
+.team-row{display:flex;justify-content:center;flex-wrap:wrap;gap:clamp(24px,4vw,44px);margin-top:clamp(34px,5vh,52px);text-align:center}
+.team-row + .team-row{margin-top:clamp(38px,6vh,58px);padding-top:clamp(34px,5vh,48px);border-top:1px solid var(--line)}
+.member{width:248px}
+.member.lead{width:292px}
+.member .portrait{width:100%;aspect-ratio:3/4;margin:0;overflow:hidden;border:1px solid var(--line);background:#efe9dd}
+.member .portrait img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.94);transition:transform .8s cubic-bezier(.2,.6,.2,1)}
+.member:hover .portrait img{transform:scale(1.035)}
+.member .ph{width:100%;height:100%;display:grid;place-items:center;
+  background:radial-gradient(90% 90% at 50% 35%,#fbf9f5 0%,#efe8da 70%,#e7ddcb 100%)}
+.member .ph b{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-weight:500;
+  font-size:110px;line-height:1;color:var(--bronze)}
+.member .grp{display:block;margin-top:20px;font-size:10px;font-weight:700;letter-spacing:.34em;
+  text-transform:uppercase;color:var(--bronze)}
+.member h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;
+  font-size:30px;line-height:1.05;margin:8px 0 5px;color:var(--ink)}
+.member.lead h3{font-size:34px}
+.member p{margin:0;font-size:10.5px;font-weight:600;letter-spacing:.22em;
+  text-transform:uppercase;color:var(--muted);line-height:1.7}
+@media (max-width:640px){
+  .team-row{gap:28px 18px}
+  .member{width:44vw;max-width:200px}.member.lead{width:44vw;max-width:220px}
+  .member .ph b{font-size:72px}
+  .member h3{font-size:25px}.member.lead h3{font-size:27px}
+}
 nav.main a.active{color:var(--bronze)}
 .page-main{padding-top:52px}
 .wa-float{position:fixed;left:18px;bottom:18px;z-index:98;width:54px;height:54px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.25);transition:transform .2s}
@@ -330,6 +357,38 @@ nav.main a.active{color:var(--bronze)}
         <p class="body-copy">What we really build is the community around them: education sessions, salon tours and hands-on support in colour, perm and care, so designers can use every formula with confidence and their clients see the difference. When our salons grow, we grow with them.</p>
         <p class="body-copy">Create with us — and be part of a professional community across Singapore and Malaysia.</p>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section class="team-sec" id="team">
+  <div class="wrap">
+    <div class="sec-head"><span class="index">02</span><h2>Our <em>Team</em></h2><span class="line"></span></div>
+    <p class="team-intro">The people behind SASAKI Professional in Singapore &amp; Malaysia — leadership, salon sales and education, working with our salon community every day.</p>
+    <div class="team-row">
+      <article class="member lead">
+        <figure class="portrait" ><div class="ph" role="img" aria-label="Sean"><b>S</b></div></figure>
+        <span class="grp">Leadership</span><h3>Sean</h3><p>Chief Executive Officer (CEO)</p>
+      </article>
+      <article class="member lead">
+        <figure class="portrait" ><div class="ph" role="img" aria-label="Brian"><b>B</b></div></figure>
+        <span class="grp">Leadership</span><h3>Brian</h3><p>Managing Director</p>
+      </article>
+    </div>
+    <div class="team-row">
+      <article class="member">
+        <figure class="portrait" ><img src="assets/team/joanne.jpg" alt="Joanne, Sales Director" loading="lazy"></figure>
+        <span class="grp">Sales</span><h3>Joanne</h3><p>Sales Director</p>
+      </article>
+      <article class="member">
+        <figure class="portrait" ><img src="assets/team/morgan.jpg" alt="Morgan, Colour Education Director" loading="lazy"></figure>
+        <span class="grp">Education</span><h3>Morgan</h3><p>Colour Education Director</p>
+      </article>
+      <article class="member">
+        <figure class="portrait" ><img src="assets/team/jameson.jpg" alt="Jameson, Perm Education Director" loading="lazy"></figure>
+        <span class="grp">Education</span><h3>Jameson</h3><p>Perm Education Director</p>
+      </article>
     </div>
   </div>
 </section>
