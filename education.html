@@ -296,6 +296,20 @@ nav.main a.active{color:var(--bronze)}
 .edu-points li::before{content:"—";position:absolute;left:0;color:var(--bronze)}
 .edu-links{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:18px}
 @media(max-width:640px){.edu-posters{grid-template-columns:1fr}}
+.edu-hero figcaption{margin-top:14px;font-size:10px;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:var(--bronze)}
+.amb-sec{background:var(--paper);border-block:1px solid var(--line)}
+.amb-intro{margin:-8px 0 0;max-width:620px;font-weight:300;font-size:14.5px;line-height:1.75;color:#45423b}
+.amb-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(22px,3vw,36px) clamp(14px,2vw,22px);margin-top:clamp(30px,4.5vh,46px)}
+.amb{text-align:left}
+.amb .portrait{margin:0;overflow:hidden;border:1px solid var(--line);background:#efe9dd;aspect-ratio:3/4}
+.amb .portrait img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.94);transition:transform .8s cubic-bezier(.2,.6,.2,1)}
+.amb:hover .portrait img{transform:scale(1.035)}
+.amb h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:27px;line-height:1.05;margin:16px 0 5px;color:var(--ink)}
+.amb .salon{margin:0;font-size:10.5px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);line-height:1.7}
+.amb .ig{display:inline-block;margin-top:6px;font-size:12px;font-weight:500;letter-spacing:.04em;color:var(--bronze);border-bottom:1px solid var(--line);padding-bottom:2px;word-break:break-all}
+.amb .ig:hover{color:var(--ink);border-color:var(--bronze)}
+@media(max-width:640px){.amb-grid{grid-template-columns:repeat(2,1fr)}.amb h3{font-size:24px}}
+
 </style>
 <link rel="canonical" href="https://sasaki.com.sg/education.html">
 <meta property="og:type" content="website">
@@ -333,13 +347,63 @@ nav.main a.active{color:var(--bronze)}
     <div class="sec-head"><span class="index">06</span><h2>Education</h2><span class="line"></span></div>
     <p class="statement">Learning to use the products properly <em>changes the result</em> in the salon.</p>
     <p class="body-copy" style="max-width:760px">Colour, perm and care — SASAKI Professional education is run for salons in Singapore and Malaysia, so teams understand the system behind the product: shade selection, mixing, technique and aftercare.</p>
-    <figure class="edu-hero"><img src="assets/about-community.jpg" alt="SASAKI Professional community — Singapore and Malaysia" loading="lazy"></figure>
+    <figure class="edu-hero"><img src="assets/education/team-photo.jpg" alt="SASAKI Ambassadors — our education team" loading="lazy"><figcaption>Sasaki Ambassadors — Our Education Team</figcaption></figure>
+  </div>
+</section>
+
+
+<section class="amb-sec" id="ambassadors">
+  <div class="wrap">
+    <div class="cat-head"><span class="index">N°1</span><h3>Sasaki <em>Ambassadors</em></h3><span class="line"></span></div>
+    <p class="amb-intro">Working colourists and stylists from salons across Singapore, sharing how they create with the SASAKI system.</p>
+    <div class="amb-grid">
+      <article class="amb">
+        <figure class="portrait"><img src="assets/ambassadors/aaron.jpg" alt="Aaron, Sasaki Ambassador — Harts Salon" loading="lazy"></figure>
+        <h3>Aaron</h3><p class="salon">Harts Salon</p>
+        <a class="ig" href="https://instagram.com/aaron_hartssalon" target="_blank" rel="noopener">@aaron_hartssalon</a>
+      </article>
+      <article class="amb">
+        <figure class="portrait"><img src="assets/ambassadors/chester.jpg" alt="Chester, Sasaki Ambassador — Be Salon" loading="lazy"></figure>
+        <h3>Chester</h3><p class="salon">Be Salon</p>
+        <a class="ig" href="https://instagram.com/chestersoh" target="_blank" rel="noopener">@chestersoh</a>
+      </article>
+      <article class="amb">
+        <figure class="portrait"><img src="assets/ambassadors/jameson.jpg" alt="Jameson, Sasaki Ambassador — Hint Salon" loading="lazy"></figure>
+        <h3>Jameson</h3><p class="salon">Hint Salon</p>
+        <a class="ig" href="https://instagram.com/jameson_hintsalonsg" target="_blank" rel="noopener">@jameson_hintsalonsg</a>
+      </article>
+      <article class="amb">
+        <figure class="portrait"><img src="assets/ambassadors/karl.jpg" alt="Karl, Sasaki Ambassador — Hei Ardour" loading="lazy"></figure>
+        <h3>Karl</h3><p class="salon">Hei Ardour</p>
+        <a class="ig" href="https://instagram.com/hei_karlko" target="_blank" rel="noopener">@hei_karlko</a>
+      </article>
+      <article class="amb">
+        <figure class="portrait"><img src="assets/ambassadors/morgan.jpg" alt="Morgan, Sasaki Ambassador — Label 39" loading="lazy"></figure>
+        <h3>Morgan</h3><p class="salon">Label 39</p>
+        <a class="ig" href="https://instagram.com/morgan_label39" target="_blank" rel="noopener">@morgan_label39</a>
+      </article>
+      <article class="amb">
+        <figure class="portrait"><img src="assets/ambassadors/peterson.jpg" alt="Peterson, Sasaki Ambassador — Label 39" loading="lazy"></figure>
+        <h3>Peterson</h3><p class="salon">Label 39</p>
+        <a class="ig" href="https://instagram.com/peterson__label39" target="_blank" rel="noopener">@peterson__label39</a>
+      </article>
+      <article class="amb">
+        <figure class="portrait"><img src="assets/ambassadors/queenie.jpg" alt="Queenie, Sasaki Ambassador — Be Salon" loading="lazy"></figure>
+        <h3>Queenie</h3><p class="salon">Be Salon</p>
+        <a class="ig" href="https://instagram.com/queeniebesalon" target="_blank" rel="noopener">@queeniebesalon</a>
+      </article>
+      <article class="amb">
+        <figure class="portrait"><img src="assets/ambassadors/wallace.jpg" alt="Wallace, Sasaki Ambassador — Kei Hair Studio" loading="lazy"></figure>
+        <h3>Wallace</h3><p class="salon">Kei Hair Studio</p>
+        <a class="ig" href="https://instagram.com/wallacesum_keihairstudio" target="_blank" rel="noopener">@wallacesum_keihairstudio</a>
+      </article>
+    </div>
   </div>
 </section>
 
 <section id="color-creator">
   <div class="wrap">
-    <div class="cat-head"><span class="index">N°1</span><h3>Color Creator <em>Class</em></h3><span class="line"></span></div>
+    <div class="cat-head"><span class="index">N°2</span><h3>Color Creator <em>Class</em></h3><span class="line"></span></div>
     <p class="body-copy" style="max-width:760px">Our colour education series with salon educators — <b>Awakening, Growth, Mastery, Legacy</b>. Previous chapters brought working colourists together to share how they design colour with the SASAKI system, from grey coverage to fashion shades and recipes. Highlights from Chapter 2 and Chapter 3 below.</p>
     <div class="edu-posters">
       <figure><a href="assets/education/color-creator-chapter-2.jpg" target="_blank" rel="noopener"><img src="assets/education/color-creator-chapter-2.jpg" alt="SASAKI Professional Color Creator Class Chapter 2 poster" loading="lazy"></a><figcaption>Previous chapter — Chapter 2 · Aaron · Karl · Chester</figcaption></figure>
@@ -353,7 +417,7 @@ nav.main a.active{color:var(--bronze)}
   <div class="wrap">
 
     <div class="cat" id="enquiry">
-      <div class="cat-head"><span class="index">N°2</span><h3>Interested in the next <em>chapter?</em></h3><span class="line"></span></div>
+      <div class="cat-head"><span class="index">N°3</span><h3>Interested in the next <em>chapter?</em></h3><span class="line"></span></div>
       <p class="body-copy" style="max-width:760px">Chapter 2 and Chapter 3 have concluded. Interested in future education for your salon team, or the next Color Creator Class chapter? Enquire and we will share details when the next session is announced.</p>
       <div class="edu-links"><a class="textlink" href="contact.html">Salon enquiry</a><a class="textlink plain" href="https://wa.me/6580105549?text=Hi%20SASAKI%20Professional%2C%20I%27m%20interested%20in%20your%20education/classes%20for%20my%20salon.%20Could%20you%20share%20more%20details%3F" target="_blank" rel="noopener">WhatsApp us</a></div>
     </div>

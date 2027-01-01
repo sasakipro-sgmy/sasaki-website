@@ -284,6 +284,8 @@ footer{background:var(--dark);color:#9d988e;padding:clamp(30px,4vh,46px) 0 28px}
 .team-intro{margin:-8px 0 0;max-width:560px;font-weight:300;font-size:14.5px;line-height:1.75;color:#45423b}
 .team-row{display:flex;justify-content:center;flex-wrap:wrap;gap:clamp(24px,4vw,44px);margin-top:clamp(34px,5vh,52px);text-align:center}
 .team-row + .team-row{margin-top:clamp(38px,6vh,58px);padding-top:clamp(34px,5vh,48px);border-top:1px solid var(--line)}
+.team-row-three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3.5vw,36px);max-width:800px;margin-inline:auto}
+.team-row-three .member{width:auto;min-width:0}
 .member{width:248px}
 .member.lead{width:292px}
 .member .portrait{width:100%;aspect-ratio:3/4;margin:0;overflow:hidden;border:1px solid var(--line);background:#efe9dd}
@@ -302,6 +304,8 @@ footer{background:var(--dark);color:#9d988e;padding:clamp(30px,4vh,46px) 0 28px}
   text-transform:uppercase;color:var(--muted);line-height:1.7}
 @media (max-width:640px){
   .team-row{gap:28px 18px}
+  .team-row-three{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 18px}
+  .team-row-three .member:last-child{grid-column:1/-1;width:44vw;max-width:200px;justify-self:center}
   .member{width:44vw;max-width:200px}.member.lead{width:44vw;max-width:220px}
   .member .ph b{font-size:72px}
   .member h3{font-size:25px}.member.lead h3{font-size:27px}
@@ -376,7 +380,7 @@ nav.main a.active{color:var(--bronze)}
         <span class="grp">Leadership</span><h3>Brian</h3><p>Managing Director</p>
       </article>
     </div>
-    <div class="team-row">
+    <div class="team-row team-row-three">
       <article class="member">
         <figure class="portrait" ><img src="assets/team/joanne.jpg" alt="Joanne, Sales Director" loading="lazy"></figure>
         <span class="grp">Sales</span><h3>Joanne</h3><p>Sales Director</p>
